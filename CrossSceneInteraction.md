@@ -14,11 +14,11 @@ The `FixedUpdate()` call makes the `PhysicsScene.Simulate()` call to each physic
 
 ### 22:10 EST
 
-Upon implementing the jobs based system described in the [last update](#2135-est-1), I discovered that Unity does not allow physics calls outside of the the main thread, meaning running each PhysicsScene on it's own thread is not possible. However after discovering this I wrote some debug logging to check when script execution occurs. 
+Upon implementing the jobs based system described in the [last update](#2135-est), I discovered that Unity does not allow physics calls outside of the the main thread, meaning running each PhysicsScene on it's own thread is not possible. However after discovering this I wrote some debug logging to check when script execution occurs. 
 
 The `OnCollision` methods for a GameObject occurs after the physics simulation occurs whilst still being in the physics block. I took advantage of this to test when script execution occurs, and it indicates that the main thread is indeed blocked until the physics simulations are complete, meaning that as long as `CrossSceneInteractionController` runs before other scripts (which can be easily done by setting it's script execution order to be earlier), we will not have to worry about the script execution timings.
 
-### 21:35 EST (1)
+### 21:35 EST
 
 Initial test implementation of such a system. Currently the preview scene in the folder demonstrates a single ball interacting with 2 different surfaces each belong to separate scenes.
 
