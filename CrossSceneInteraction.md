@@ -10,11 +10,13 @@ The `FixedUpdate()` call makes the `PhysicsScene.Simulate()` call to each physic
 
 # Update Logs
 
-## October 20th, 2023, 21:35 EST
+## October 20th, 2023
+
+### 21:35 EST
 
 Initial test implementation of such a system. Currently the preview scene in the folder demonstrates a single ball interacting with 2 different surfaces each belong to separate scenes.
 
-### Script Execution Order
+#### Script Execution Order
 
 [Order of execution for event functions](https://docs.unity3d.com/Manual/ExecutionOrder.html#UpdateOrder) shows a useful flowchart for script execution order (including the engine's subsystems). One issue however is that Unity's `FixedUpdate()` occurs within the same block in the script execution order regardless of which PhysicsScene they belong to. As seen in this [issue on stackoverflow](https://stackoverflow.com/questions/74643902/manual-update-in-physics-scene-doesnt-work-properly-in-unity3d), a GameObject's script records the velocity of the object during a 'FixedUpdate()' call, and that velocity is used during a collision to compute a resulting velocity. However because `PhysicsScene.Simulate()` doesn't make a call to 'FixedUpdate()', that velocity is never even recorded and defaults to the zero vector, leaving the object stuck at a collision point.
 
