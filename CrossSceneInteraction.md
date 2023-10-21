@@ -12,7 +12,11 @@ The `FixedUpdate()` call makes the `PhysicsScene.Simulate()` call to each physic
 
 ## October 20th, 2023
 
-### 21:35 EST
+### 22:10 EST
+
+Upon implementing the jobs based system described in (1), 
+
+### 21:35 EST (1)
 
 Initial test implementation of such a system. Currently the preview scene in the folder demonstrates a single ball interacting with 2 different surfaces each belong to separate scenes.
 
