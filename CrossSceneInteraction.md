@@ -10,6 +10,28 @@ The `FixedUpdate()` call makes the `PhysicsScene.Simulate()` call to each physic
 
 # Update Logs
 
+## October 21st, 2023
+
+### 16:34 EST
+
+#### Collision Synchronization
+
+Completed the logic for collision synchronization.
+ 
+### 14:39 EST
+
+#### Collision Synchronization
+Started progress on some more advanced collision synchronization logic.
+
+For the demo from [yesterday](#october-20th-2023 [https://github.com/ThatGenericName/UnityLongDistancePhysics/tree/dc974fbdd179b3cdc3f4f1c012c1abff19ae9d2e]((code)), a rudimentary collision synchronization system was used, a simple first-come first-served logic was used and other collision synchronization requests for a single object was ignored. Obviously this is not usable for more complex collisions involving multiple objects.
+
+Currently, each `CSI_PhysicsObject` has an ID and a SubID. A 'CSI_CollisionSyncData' struct is used containing some collision data, that being the request object id, request object sub id, and the other collision object ID. I will add pre and post collision kinematic data into the struct.
+
+If 2 sub-objects requests collision synchronization at the same time, if the "other" object for both requests are the same, they will be considered duplicates and the extra will be discarded. If not, it will be kept. Next if there are more than one synchronization request remaining, the pre and post collision data Is used to obtain a difference, which will be averaged to apply to the objects.
+
+There's also the case where a single object makes multiple synchronization requests.
+
+
 ## October 20th, 2023
 
 ### 22:10 EST
