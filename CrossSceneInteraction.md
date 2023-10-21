@@ -10,7 +10,7 @@ The `FixedUpdate()` call makes the `PhysicsScene.Simulate()` call to each physic
 
 # Update Logs
 
-## 21:35 EST, October 20th, 2023
+## October 20th, 2023, 21:35 EST
 
 Initial test implementation of such a system. Currently the preview scene in the folder demonstrates a single ball interacting with 2 different surfaces each belong to separate scenes.
 
