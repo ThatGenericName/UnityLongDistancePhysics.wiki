@@ -5,3 +5,27 @@ The wiki will be used to document my experiment with completing the goal outline
 # File Structure
 
 All code files will be placed under `/Assets/Scripts/`. Each folder will contain the experimental code I used, with the final product of this project being placed under `/Assets/Scripts/LongDistancePhysics/`
+
+
+# Todo/Progress List
+
+## Engine Exploration
+
+This list contains the mini-projects I'm doing to see what I am capable of doing in the engine.
+
+ 
+* Cross Scene Interactions
+* * Multiple Physics Scenes
+* * * ~~Scene Instantiation~~
+* * * * ~~Instantiating existing objects.~~
+* * * ~~Object Instantiation~~
+* * Object Synchronization between scenes.
+* * * ~~Collision handling between scenes~~
+* * * * ~~Single Collision Request~~
+* * * * ~~Multiple Collision Request~~
+* * * Object Synchronization Check
+* Higher Precision Numeric System
+* Object Clustering/Chunking
+
+
+* Physics Wrapper
