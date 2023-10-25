@@ -25,6 +25,7 @@ This list contains the mini-projects I'm doing to see what I am capable of doing
 * * * * ~~Multiple Collision Request~~
 * * * Object Synchronization Check
 * Higher Precision Numeric System
+* * Mathematics and Logical Systems
 * Object Clustering/Chunking
 
 
