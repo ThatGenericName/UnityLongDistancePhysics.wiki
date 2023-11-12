@@ -25,7 +25,7 @@ Completed the logic for collision synchronization.
 #### Collision Synchronization
 Started progress on some more advanced collision synchronization logic.
 
-For the demo from [yesterday](#october-20th-2023 [https://github.com/ThatGenericName/UnityLongDistancePhysics/tree/dc974fbdd179b3cdc3f4f1c012c1abff19ae9d2e]((code)), a rudimentary collision synchronization system was used, a simple first-come first-served logic was used and other collision synchronization requests for a single object was ignored. Obviously this is not usable for more complex collisions involving multiple objects.
+For the demo from [yesterday](#october-20th-2023) [https://github.com/ThatGenericName/UnityLongDistancePhysics/tree/dc974fbdd179b3cdc3f4f1c012c1abff19ae9d2e]((code)), a rudimentary collision synchronization system was used, a simple first-come first-served logic was used and other collision synchronization requests for a single object was ignored. Obviously this is not usable for more complex collisions involving multiple objects.
 
 Currently, each `CSI_PhysicsObject` has an ID and a SubID. A 'CSI_CollisionSyncData' struct is used containing some collision data, that being the request object id, request object sub id, and the other collision object ID. I will add pre and post collision kinematic data into the struct.
 
