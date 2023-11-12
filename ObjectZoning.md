@@ -27,3 +27,5 @@ To setup these leaf nodes, nodes are created for all priority 0 objects. Next, P
 ### Leaf Node Occlusion.
 
 To reduce duplicate physics simulations, an "occlusion" system exists for inserting objects into nodes. If there is another node between an object and the node center, it will not be added into the node. Essentially as a Node will always simulate objects around itself, for another node in some direction, it does not need to worry about simulating objects that are on the opposite side of the node.
+
+# 
