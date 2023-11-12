@@ -28,4 +28,8 @@ To setup these leaf nodes, nodes are created for all priority 0 objects. Next, P
 
 To reduce duplicate physics simulations, an "occlusion" system exists for inserting objects into nodes. If there is another node between an object and the node center, it will not be added into the node. Essentially as a Node will always simulate objects around itself, for another node in some direction, it does not need to worry about simulating objects that are on the opposite side of the node.
 
-# 
+# Update Logs
+
+## November 11th, 2023
+
+The folders `ObjectZoning1` and `ObjectZoning2` contains test and demo code, they're very unorganized. ObjectZoning3 will contain the organized code meant to be much closer to what the final result should be. 
