@@ -30,6 +30,10 @@ To reduce duplicate physics simulations, an "occlusion" system exists for insert
 
 # Update Logs
 
+## November 12th, 2023
+
+Begun work on a more polished version of the code. Uses [Bounds](https://docs.unity3d.com/ScriptReference/Bounds.html) for intersection tests instead of my own solution. A few extension methods are created in /LongDistancePhysics/ for this struct.
+
 ## November 11th, 2023
 
 The folders `/ObjectZoning1/` and `/ObjectZoning2/` contains initial test and demo code, they're very unorganized. ObjectZoning3 will contain the organized code meant to be much closer to what the final result should be. 
