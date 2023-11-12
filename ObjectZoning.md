@@ -32,4 +32,4 @@ To reduce duplicate physics simulations, an "occlusion" system exists for insert
 
 ## November 11th, 2023
 
-The folders `ObjectZoning1` and `ObjectZoning2` contains test and demo code, they're very unorganized. ObjectZoning3 will contain the organized code meant to be much closer to what the final result should be. 
+The folders `/ObjectZoning1/` and `/ObjectZoning2/` contains initial test and demo code, they're very unorganized. ObjectZoning3 will contain the organized code meant to be much closer to what the final result should be. 
