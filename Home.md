@@ -27,6 +27,9 @@ This list contains the mini-projects I'm doing to see what I am capable of doing
 * Higher Precision Numeric System
 * * Mathematics and Logical Systems
 * Object Clustering/Chunking
+* * ~~Basic Datastructure~~
+* * ~~Dynamic Updates~~
+* * Inserting new nodes and objects into the data structure
 
 
 * Physics Wrapper
