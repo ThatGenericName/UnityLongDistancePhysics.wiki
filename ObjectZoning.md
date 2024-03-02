@@ -4,25 +4,27 @@ This system uses 2 separate zoning systems
 * Static Bounding Volumes
 * Dynamic Bounding Volumes
 
-# Static Bounding Volumes
+# Static Bounding Volumes (`SpatialHashGrid`)
 
 The world is subdivided into fixed, equally sized bounding volumes or "chunks". This system is primarily used for proximity detection and object searching.
 
-Chunks are stored in a dictionary using a 3 integer key and are updated every `FixedUpdate`.
+Chunks are stored in a dictionary using a Vector3Int and are updated every `FixedUpdate`.
 
-# Dynamic Bounding Volumes
+# Dynamic Bounding Volumes (`FloatingSpatialTree`)
 
 These bounding volumes are attached to each object and represents a physics instance. Once leaf nodes are established and updated, a BSP tree is established for the purposes of ray-casting between physics partitions.
 
+While the positioning and contents of each leaf node in the FST is not updated every tick, the tree itself is rebuilt every tick. It seems to be performant enough at the moment but in the future I will be looking into a tree structure that does not rebuild every tick, and also possible multi-threaded implementation of the tree building process. As building the tree has only consisted of a small portion of the runtime I have skipped this portion.
+
+For future reference, some ideas I've come up with so far is:
+* Infrequent Rebuilds: reduce the frequency of the tree rebuilds. Simple basic solution.
+* Partial Rebuilds: When there's lots of leaf nodes, the top few layers of the tree is unlikely to change much, instead of a full rebuild of the tree every tick, leave that to a certain frequency and only a portion of the tree is rebuilt every tick, and possible at offset frequencies.
+* Change threshold: create an algorithm to determine how much the tree from a certain node has changed. Once the amount changed has passed a certain threshold, rebuild the tree from that point.
+
+
 ## Leaf Nodes
 
-Objects are sorted by 2 categories, Priority 0, 1.
 
-Priority 0 objects always need their own node. Although they can belong in other nodes they will always have their own node.
-
-Priority 1 objects, only have their own node if there are no other nodes they can be inserted into. 
-
-To setup these leaf nodes, nodes are created for all priority 0 objects. Next, Priority 1 objects are inserted into these nodes. Remaining uninserted "free objects" are then organized into spatially aligned Octatrees to determine node centers.
 
 ### Leaf Node Occlusion.
 
