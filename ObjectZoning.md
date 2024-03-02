@@ -30,6 +30,11 @@ To reduce duplicate physics simulations, an "occlusion" system exists for insert
 
 # Update Logs
 
+## March 1st, 2024
+I resumed working on this over the last 2 weeks and have completed an initial version of the data structures above. I 
+
+Within the project they are called `SpatialHashGrid`(named that because [I was watching SimonDev's video on the same concept when I had resumed this project](https://youtu.be/sx4IIQL0x7c?si=FmosRpXU6RMsLqwC)), and `FloatingSpatialTree`.
+
 ## November 12th, 2023
 
 Begun work on a more polished version of the code. Uses [Bounds](https://docs.unity3d.com/ScriptReference/Bounds.html) for intersection tests instead of my own solution. A few extension methods are created in /LongDistancePhysics/ for this struct.
